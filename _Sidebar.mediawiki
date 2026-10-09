@@ -6,5 +6,5 @@
 * <a href="https://github.com/SoaringSaber/Casualties-Untold/wiki">Header (TBA)</a>
 * <a href="https://github.com/SoaringSaber/Casualties-Untold/wiki">Player (TBA)</a>
 * <a href="https://github.com/SoaringSaber/Casualties-Untold/wiki">NPCs/Traders (TBA)</a>
-* <a href="https://github.com/SoaringSaber/Casualties-Untold/wiki">Passages (TBA)</a>
+* <a href="https://github.com/SoaringSaber/Casualties-Untold/wiki/Passages">Passages (WIP)</a>
 <hr>
