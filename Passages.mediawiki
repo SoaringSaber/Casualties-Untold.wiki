@@ -1,4 +1,4 @@
-== Description ==
+= Passages =
 Passages are Twine's term for "a single screen of text or a unique 'page'". <i>Casualties: Untold</i> uses passages in a weird way, but for good reason.
 
 A caveat with using "PassageHeader" (the part of the game that holds the <a href="https://github.com/SoaringSaber/Casualties-Untold/wiki/Header">Header</a>) as a main part of the game's functionality is that every time a new passage renders, it <b>re-renders</b> everything else, including the sidebar (which will hold the health panel and such). This normally wouldn't be an issue (unless your hardware runs slow), but with SugarCube's stylization, the image in the passage will actually FLASH. The flash is extremely noticeable, and thus, I made the Viewport as it is now.
